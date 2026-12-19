@@ -48,6 +48,8 @@
 
 ## 复现
 
-- 配图脚本：[`scripts/make_stage52_figures.py`](scripts/make_stage52_figures.py)（matplotlib，中文字体 Microsoft YaHei）。原工程内它读取 `runs/stage51_deploy_calib.json` 与 `runs/stage52_predictability_decomp.json`；这两个结果文件未随仓库附带。
+- 配图脚本：[`scripts/make_stage52_figures.py`](scripts/make_stage52_figures.py)（matplotlib，中文字体 Microsoft YaHei）。
+- 结果数据：[`runs/stage51_deploy_calib.json`](runs/stage51_deploy_calib.json)（170 KB，Stage 51 的 `train_pd` 主表）与 [`runs/stage52_predictability_decomp.json`](runs/stage52_predictability_decomp.json)（53 KB，Stage 52 的 between/within 分解、配对 Δ、分层、胜负率）。
+- 在仓库根目录执行 `python scripts/make_stage52_figures.py` 即重出 `figures/` 下三张图（脚本读 `runs/`、写 `figures/`）。
 - 图 2(A) 散点用 Stage 43 系列的 `xfit_pd` 口径（与总榜 B 一致），图 1 / 图 2(B) / 图 3 用 Stage 51 起的 `train_pd` 口径，二者差 ≤.002。
 - 完整逐轮表格、boot CI、事故记录见原工程 `STAGE43_TOKEN_PRED_REPORT.md`（§1–§20）与 `STAGE43_46B_PAPER.md`。
